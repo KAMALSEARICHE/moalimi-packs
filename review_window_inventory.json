@@ -1,0 +1,71 @@
+{
+  "buttons": [
+    "Enregistrer la configuration",
+    "Tester la connexion"
+  ],
+  "entry_values": [
+    "https://api.example.test/v1/text-to-speech/{voice_id}",
+    "POST",
+    "xi-api-key",
+    "text",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "labels": [
+    "REVISION DE LA CONFIGURATION API",
+    "API : Mock | Version : 1\\nOperation : POST /v1/text-to-speech/{voice_id}\\nDescription : Create speech\\nChamps detectes : text, model_id\\nReponse : audio/mpeg",
+    "Endpoint",
+    "Methode HTTP",
+    "Type d'authentification",
+    "Nom de l'en-tete / parametre API Key",
+    "Format de la requete",
+    "Champ du texte",
+    "Champ de la voix",
+    "Identifiant de la voix pour le test",
+    "Vitesse",
+    "Tonalite",
+    "JSON Body: model_id (string, optional)",
+    "Les champs supplementaires sont extraits automatiquement de la documentation.",
+    "Mode de reponse",
+    "Champ contenant l'URL audio",
+    "Le profil restera desactive apres l'enregistrement. Le test de connexion sera une etape separee.",
+    "",
+    "Verification automatique en cours..."
+  ],
+  "option_menus": [
+    {
+      "value": "api_key_header",
+      "values": [
+        "none",
+        "bearer",
+        "api_key_header",
+        "custom_header",
+        "api_key_query"
+      ]
+    },
+    {
+      "value": "json",
+      "values": [
+        "json",
+        "form",
+        "urlencoded",
+        "multipart",
+        "raw"
+      ]
+    },
+    {
+      "value": "binary",
+      "values": [
+        "json_url",
+        "json_auto",
+        "json_base64",
+        "binary"
+      ]
+    }
+  ],
+  "title": "Configuration API - elevenlabs_io"
+}

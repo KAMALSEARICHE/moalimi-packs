@@ -1,0 +1,16 @@
+{
+  "provider_order": [
+    "nutq",
+    "sonex",
+    "chatgpt",
+    "ondoku",
+    "elevenlabs_io"
+  ],
+  "review_target": {
+    "chatgpt": "elevenlabs_io",
+    "elevenlabs_io": "elevenlabs_io",
+    "nutq": "elevenlabs_io",
+    "ondoku": "elevenlabs_io",
+    "sonex": "elevenlabs_io"
+  }
+}

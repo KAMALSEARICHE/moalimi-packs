@@ -1,0 +1,264 @@
+{
+  "convert_discovered_value": [
+    {
+      "input": [
+        "12",
+        {
+          "type": "integer"
+        }
+      ],
+      "result": 12
+    },
+    {
+      "input": [
+        "3.5",
+        {
+          "type": "number"
+        }
+      ],
+      "result": 3.5
+    },
+    {
+      "input": [
+        "yes",
+        {
+          "type": "boolean"
+        }
+      ],
+      "result": true
+    },
+    {
+      "input": [
+        "0",
+        {
+          "type": "bool"
+        }
+      ],
+      "result": false
+    },
+    {
+      "input": [
+        "maybe",
+        {
+          "type": "boolean"
+        }
+      ],
+      "raises": "ValueError"
+    },
+    {
+      "input": [
+        "{\"a\": [1, 2]}",
+        {
+          "type": "object"
+        }
+      ],
+      "result": {
+        "a": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "input": [
+        "[1, 2",
+        {
+          "type": "array"
+        }
+      ],
+      "raises": "JSONDecodeError"
+    },
+    {
+      "input": [
+        "hello",
+        {
+          "type": "string"
+        }
+      ],
+      "result": "hello"
+    },
+    {
+      "input": [
+        "x",
+        {}
+      ],
+      "result": "x"
+    },
+    {
+      "input": [
+        "abc",
+        {
+          "type": "integer"
+        }
+      ],
+      "raises": "ValueError"
+    }
+  ],
+  "field_label": [
+    {
+      "input": [
+        "text",
+        {
+          "required": true,
+          "type": "string"
+        },
+        "body"
+      ],
+      "result": "body: text (string, required)"
+    },
+    {
+      "input": [
+        "speed",
+        {
+          "required": false
+        },
+        "query"
+      ],
+      "result": "query: speed (unknown, optional)"
+    },
+    {
+      "input": [
+        "voice",
+        {},
+        "path"
+      ],
+      "result": "path: voice (unknown, optional)"
+    }
+  ],
+  "initial_field_value": [
+    {
+      "input": {
+        "default": 1.0
+      },
+      "result": "1.0"
+    },
+    {
+      "input": {
+        "example": "abc"
+      },
+      "result": "abc"
+    },
+    {
+      "input": {
+        "default": 0
+      },
+      "result": "0"
+    },
+    {
+      "input": {
+        "default": null,
+        "example": null
+      },
+      "result": ""
+    },
+    {
+      "input": {},
+      "result": ""
+    }
+  ],
+  "operation_score": [
+    {
+      "input": {
+        "method": "POST",
+        "operation_id": "tts",
+        "path": "/v1/text-to-speech/{voice_id}",
+        "request_fields": [
+          "text",
+          "model_id"
+        ],
+        "responses": [
+          {
+            "fields": []
+          }
+        ],
+        "summary": "Create speech",
+        "tags": [
+          "text-to-speech"
+        ]
+      },
+      "result": 104
+    },
+    {
+      "input": {
+        "method": "POST",
+        "operation_id": "stt",
+        "path": "/v1/speech-to-text",
+        "request_fields": [
+          "file"
+        ],
+        "responses": [
+          {
+            "fields": [
+              "text"
+            ]
+          }
+        ],
+        "summary": "Transcribe",
+        "tags": [
+          "speech-to-text"
+        ]
+      },
+      "result": -100
+    },
+    {
+      "input": {
+        "method": "GET",
+        "operation_id": "voices",
+        "path": "/v1/voices",
+        "request_fields": [],
+        "responses": [
+          {
+            "fields": [
+              "voices"
+            ]
+          }
+        ],
+        "summary": "List voices",
+        "tags": [
+          "voices"
+        ]
+      },
+      "result": -100
+    },
+    {
+      "input": {
+        "method": "DELETE",
+        "operation_id": "del",
+        "path": "/v1/voices/{id}",
+        "request_fields": [],
+        "responses": [],
+        "summary": "Delete",
+        "tags": []
+      },
+      "result": -100
+    },
+    {
+      "input": {
+        "description": "Generate audio from text",
+        "method": "post",
+        "operation_id": "",
+        "path": "/synthesize",
+        "request_fields": [
+          "text",
+          "voice"
+        ],
+        "responses": [
+          {
+            "fields": [
+              "audio_url"
+            ]
+          }
+        ],
+        "summary": "Synthesize audio",
+        "tags": [
+          "audio"
+        ]
+      },
+      "result": 59
+    },
+    {
+      "input": {},
+      "result": -100
+    }
+  ]
+}

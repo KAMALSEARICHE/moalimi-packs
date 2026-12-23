@@ -1,0 +1,98 @@
+{
+    "version": 1,
+    "providers": {
+        "nutq": {
+            "name": "Nutq",
+            "enabled": true,
+            "api_url": "https://nutq.online/api/generate",
+            "auth_type": "none",
+            "voices": [
+                {
+                    "voice_id": "ar-SA-ZariyahNeural",
+                    "name": "Zariyah",
+                    "language": "ar-SA",
+                    "description": "Saudi Arabic",
+                    "enabled": true,
+                    "is_default": true
+                }
+            ],
+            "engine": {
+                "enabled": true,
+                "type": "python_script",
+                "script": "build_pack.py",
+                "voice_arg": "--voice-id"
+            }
+        },
+        "sonex": {
+            "name": "Sonex Labs",
+            "enabled": true,
+            "api_url": "https://api.sonexlabs.com/v1/speech",
+            "auth_type": "bearer",
+            "api_key_file": "sonex_api_key.txt",
+            "voices": [
+                {
+                    "voice_id": "s8txd4gyb5",
+                    "name": "Nour",
+                    "language": "ar",
+                    "description": "Arabic",
+                    "enabled": true,
+                    "is_default": true
+                }
+            ],
+            "engine": {
+                "enabled": true,
+                "type": "python_script",
+                "script": "build_pack_sonex.py",
+                "voice_arg": "--voice-id"
+            }
+        },
+        "chatgpt": {
+            "name": "chatgpt",
+            "enabled": true,
+            "api_url": "https://chatgpt.com/",
+            "auth_type": "bearer",
+            "voices": [
+                {
+                    "voice_id": "X3CHATLIVE",
+                    "name": "RAOUL",
+                    "language": "SP",
+                    "description": "SPANICE",
+                    "enabled": true,
+                    "is_default": false
+                },
+                {
+                    "voice_id": "5599KAMAL",
+                    "name": "MINA",
+                    "language": "AR",
+                    "description": "MINA VOIX",
+                    "enabled": true,
+                    "is_default": true
+                }
+            ],
+            "engine": null
+        },
+        "ondoku": {
+            "name": "Ondoku",
+            "enabled": true,
+            "api_url": "https://ondoku3.com/",
+            "auth_type": "api_key",
+            "voices": []
+        },
+        "elevenlabs_io": {
+            "name": "elevenlabs.io",
+            "enabled": true,
+            "api_url": "https://elevenlabs.io/",
+            "auth_type": "api_key",
+            "voices": [
+                {
+                    "voice_id": "qIEmD8sfi4dghtzs0qfd",
+                    "name": "NOUR",
+                    "language": "ar",
+                    "description": "elevenlabs.io",
+                    "enabled": true,
+                    "is_default": false
+                }
+            ]
+        }
+    }
+}
