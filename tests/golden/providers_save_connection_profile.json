@@ -1,0 +1,33 @@
+{
+  "authentication": {
+    "header": "xi-api-key",
+    "prefix": "",
+    "type": "api_key_header"
+  },
+  "confirmed": false,
+  "connection_method": "api_custom",
+  "discovery_status": "discovered",
+  "enabled": true,
+  "endpoint": "https://api.elevenlabs.io/v1/text-to-speech/{voice_id}",
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "method": "POST",
+  "path_params": {},
+  "payload": {
+    "apply_language_text_normalization": false,
+    "apply_text_normalization": "auto",
+    "model_id": "eleven_multilingual_v2",
+    "text": "{text}"
+  },
+  "query_params": {
+    "enable_logging": true,
+    "output_format": "mp3_44100_128"
+  },
+  "request_format": "json",
+  "response": {
+    "mode": "binary",
+    "url_field": "audio_url"
+  },
+  "timeout": 60
+}

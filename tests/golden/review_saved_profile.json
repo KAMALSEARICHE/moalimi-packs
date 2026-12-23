@@ -1,0 +1,27 @@
+{
+  "authentication": {
+    "header": "xi-api-key",
+    "prefix": "",
+    "type": "api_key_header"
+  },
+  "confirmed": false,
+  "connection_method": "api_custom",
+  "discovery_status": "discovered",
+  "enabled": false,
+  "endpoint": "https://api.example.test/v1/text-to-speech/{voice_id}",
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "method": "POST",
+  "path_params": {},
+  "payload": {
+    "text": "{text}"
+  },
+  "query_params": {},
+  "request_format": "json",
+  "response": {
+    "mode": "binary",
+    "url_field": "audio_url"
+  },
+  "timeout": 60
+}

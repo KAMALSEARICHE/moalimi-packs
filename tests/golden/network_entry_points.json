@@ -1,0 +1,14 @@
+[
+  {
+    "enclosing_functions": "show_providers.review_discovered_api.test_reviewed_connection.worker",
+    "name": "UniversalTTS"
+  },
+  {
+    "enclosing_functions": "show_providers.review_discovered_api.start_safe_connection_check.safe_worker",
+    "name": "check_api_connection"
+  },
+  {
+    "enclosing_functions": "show_providers.start_api_discovery.worker",
+    "name": "discover_api"
+  }
+]

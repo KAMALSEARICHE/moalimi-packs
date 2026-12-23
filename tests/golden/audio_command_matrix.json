@@ -1,0 +1,975 @@
+{
+  "elevenlabs_io|year2|arabic|dry": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/generic_runner.py",
+        "--level",
+        "year2",
+        "--subject",
+        "arabic",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/elevenlabs_io_year2_arabic",
+        "--voice-id",
+        "qIEmD8sfi4dghtzs0qfd",
+        "--provider-id",
+        "elevenlabs_io",
+        "--dry-run"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "elevenlabs_io|year2|arabic|real": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/generic_runner.py",
+        "--level",
+        "year2",
+        "--subject",
+        "arabic",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/elevenlabs_io_year2_arabic",
+        "--voice-id",
+        "qIEmD8sfi4dghtzs0qfd",
+        "--provider-id",
+        "elevenlabs_io"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "elevenlabs_io|year2|arts|dry": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/generic_runner.py",
+        "--level",
+        "year2",
+        "--subject",
+        "arts",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/elevenlabs_io_year2_arts",
+        "--voice-id",
+        "qIEmD8sfi4dghtzs0qfd",
+        "--provider-id",
+        "elevenlabs_io",
+        "--dry-run"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "elevenlabs_io|year2|arts|real": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/generic_runner.py",
+        "--level",
+        "year2",
+        "--subject",
+        "arts",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/elevenlabs_io_year2_arts",
+        "--voice-id",
+        "qIEmD8sfi4dghtzs0qfd",
+        "--provider-id",
+        "elevenlabs_io"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "elevenlabs_io|year2|civic_education|dry": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/generic_runner.py",
+        "--level",
+        "year2",
+        "--subject",
+        "civic_education",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/elevenlabs_io_year2_civic_education",
+        "--voice-id",
+        "qIEmD8sfi4dghtzs0qfd",
+        "--provider-id",
+        "elevenlabs_io",
+        "--dry-run"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "elevenlabs_io|year2|civic_education|real": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/generic_runner.py",
+        "--level",
+        "year2",
+        "--subject",
+        "civic_education",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/elevenlabs_io_year2_civic_education",
+        "--voice-id",
+        "qIEmD8sfi4dghtzs0qfd",
+        "--provider-id",
+        "elevenlabs_io"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "elevenlabs_io|year2|islamic_education|dry": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/generic_runner.py",
+        "--level",
+        "year2",
+        "--subject",
+        "islamic_education",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/elevenlabs_io_year2_islamic_education",
+        "--voice-id",
+        "qIEmD8sfi4dghtzs0qfd",
+        "--provider-id",
+        "elevenlabs_io",
+        "--dry-run"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "elevenlabs_io|year2|islamic_education|real": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/generic_runner.py",
+        "--level",
+        "year2",
+        "--subject",
+        "islamic_education",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/elevenlabs_io_year2_islamic_education",
+        "--voice-id",
+        "qIEmD8sfi4dghtzs0qfd",
+        "--provider-id",
+        "elevenlabs_io"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "elevenlabs_io|year2|mathematics|dry": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/generic_runner.py",
+        "--level",
+        "year2",
+        "--subject",
+        "mathematics",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/elevenlabs_io_year2_mathematics",
+        "--voice-id",
+        "qIEmD8sfi4dghtzs0qfd",
+        "--provider-id",
+        "elevenlabs_io",
+        "--dry-run"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "elevenlabs_io|year2|mathematics|real": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/generic_runner.py",
+        "--level",
+        "year2",
+        "--subject",
+        "mathematics",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/elevenlabs_io_year2_mathematics",
+        "--voice-id",
+        "qIEmD8sfi4dghtzs0qfd",
+        "--provider-id",
+        "elevenlabs_io"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "elevenlabs_io|year2|physical_education|dry": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/generic_runner.py",
+        "--level",
+        "year2",
+        "--subject",
+        "physical_education",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/elevenlabs_io_year2_physical_education",
+        "--voice-id",
+        "qIEmD8sfi4dghtzs0qfd",
+        "--provider-id",
+        "elevenlabs_io",
+        "--dry-run"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "elevenlabs_io|year2|physical_education|real": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/generic_runner.py",
+        "--level",
+        "year2",
+        "--subject",
+        "physical_education",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/elevenlabs_io_year2_physical_education",
+        "--voice-id",
+        "qIEmD8sfi4dghtzs0qfd",
+        "--provider-id",
+        "elevenlabs_io"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "elevenlabs_io|year2|science_technology|dry": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/generic_runner.py",
+        "--level",
+        "year2",
+        "--subject",
+        "science_technology",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/elevenlabs_io_year2_science_technology",
+        "--voice-id",
+        "qIEmD8sfi4dghtzs0qfd",
+        "--provider-id",
+        "elevenlabs_io",
+        "--dry-run"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "elevenlabs_io|year2|science_technology|real": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/generic_runner.py",
+        "--level",
+        "year2",
+        "--subject",
+        "science_technology",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/elevenlabs_io_year2_science_technology",
+        "--voice-id",
+        "qIEmD8sfi4dghtzs0qfd",
+        "--provider-id",
+        "elevenlabs_io"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "nutq|year2|arabic|dry": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/build_pack.py",
+        "--level",
+        "year2",
+        "--subject",
+        "arabic",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/nutq_year2_arabic",
+        "--voice-id",
+        "ar-SA-ZariyahNeural",
+        "--dry-run"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "nutq|year2|arabic|real": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/build_pack.py",
+        "--level",
+        "year2",
+        "--subject",
+        "arabic",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/nutq_year2_arabic",
+        "--voice-id",
+        "ar-SA-ZariyahNeural"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "nutq|year2|arts|dry": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/build_pack.py",
+        "--level",
+        "year2",
+        "--subject",
+        "arts",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/nutq_year2_arts",
+        "--voice-id",
+        "ar-SA-ZariyahNeural",
+        "--dry-run"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "nutq|year2|arts|real": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/build_pack.py",
+        "--level",
+        "year2",
+        "--subject",
+        "arts",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/nutq_year2_arts",
+        "--voice-id",
+        "ar-SA-ZariyahNeural"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "nutq|year2|civic_education|dry": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/build_pack.py",
+        "--level",
+        "year2",
+        "--subject",
+        "civic_education",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/nutq_year2_civic_education",
+        "--voice-id",
+        "ar-SA-ZariyahNeural",
+        "--dry-run"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "nutq|year2|civic_education|real": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/build_pack.py",
+        "--level",
+        "year2",
+        "--subject",
+        "civic_education",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/nutq_year2_civic_education",
+        "--voice-id",
+        "ar-SA-ZariyahNeural"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "nutq|year2|islamic_education|dry": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/build_pack.py",
+        "--level",
+        "year2",
+        "--subject",
+        "islamic_education",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/nutq_year2_islamic_education",
+        "--voice-id",
+        "ar-SA-ZariyahNeural",
+        "--dry-run"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "nutq|year2|islamic_education|real": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/build_pack.py",
+        "--level",
+        "year2",
+        "--subject",
+        "islamic_education",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/nutq_year2_islamic_education",
+        "--voice-id",
+        "ar-SA-ZariyahNeural"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "nutq|year2|mathematics|dry": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/build_pack.py",
+        "--level",
+        "year2",
+        "--subject",
+        "mathematics",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/nutq_year2_mathematics",
+        "--voice-id",
+        "ar-SA-ZariyahNeural",
+        "--dry-run"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "nutq|year2|mathematics|real": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/build_pack.py",
+        "--level",
+        "year2",
+        "--subject",
+        "mathematics",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/nutq_year2_mathematics",
+        "--voice-id",
+        "ar-SA-ZariyahNeural"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "nutq|year2|physical_education|dry": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/build_pack.py",
+        "--level",
+        "year2",
+        "--subject",
+        "physical_education",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/nutq_year2_physical_education",
+        "--voice-id",
+        "ar-SA-ZariyahNeural",
+        "--dry-run"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "nutq|year2|physical_education|real": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/build_pack.py",
+        "--level",
+        "year2",
+        "--subject",
+        "physical_education",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/nutq_year2_physical_education",
+        "--voice-id",
+        "ar-SA-ZariyahNeural"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "nutq|year2|science_technology|dry": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/build_pack.py",
+        "--level",
+        "year2",
+        "--subject",
+        "science_technology",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/nutq_year2_science_technology",
+        "--voice-id",
+        "ar-SA-ZariyahNeural",
+        "--dry-run"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "nutq|year2|science_technology|real": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/build_pack.py",
+        "--level",
+        "year2",
+        "--subject",
+        "science_technology",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/nutq_year2_science_technology",
+        "--voice-id",
+        "ar-SA-ZariyahNeural"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "sonex|year2|arabic|dry": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/build_pack_sonex.py",
+        "--level",
+        "year2",
+        "--subject",
+        "arabic",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/sonex_year2_arabic",
+        "--voice-id",
+        "s8txd4gyb5",
+        "--dry-run"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "sonex|year2|arabic|real": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/build_pack_sonex.py",
+        "--level",
+        "year2",
+        "--subject",
+        "arabic",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/sonex_year2_arabic",
+        "--voice-id",
+        "s8txd4gyb5"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "sonex|year2|arts|dry": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/build_pack_sonex.py",
+        "--level",
+        "year2",
+        "--subject",
+        "arts",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/sonex_year2_arts",
+        "--voice-id",
+        "s8txd4gyb5",
+        "--dry-run"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "sonex|year2|arts|real": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/build_pack_sonex.py",
+        "--level",
+        "year2",
+        "--subject",
+        "arts",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/sonex_year2_arts",
+        "--voice-id",
+        "s8txd4gyb5"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "sonex|year2|civic_education|dry": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/build_pack_sonex.py",
+        "--level",
+        "year2",
+        "--subject",
+        "civic_education",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/sonex_year2_civic_education",
+        "--voice-id",
+        "s8txd4gyb5",
+        "--dry-run"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "sonex|year2|civic_education|real": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/build_pack_sonex.py",
+        "--level",
+        "year2",
+        "--subject",
+        "civic_education",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/sonex_year2_civic_education",
+        "--voice-id",
+        "s8txd4gyb5"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "sonex|year2|islamic_education|dry": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/build_pack_sonex.py",
+        "--level",
+        "year2",
+        "--subject",
+        "islamic_education",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/sonex_year2_islamic_education",
+        "--voice-id",
+        "s8txd4gyb5",
+        "--dry-run"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "sonex|year2|islamic_education|real": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/build_pack_sonex.py",
+        "--level",
+        "year2",
+        "--subject",
+        "islamic_education",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/sonex_year2_islamic_education",
+        "--voice-id",
+        "s8txd4gyb5"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "sonex|year2|mathematics|dry": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/build_pack_sonex.py",
+        "--level",
+        "year2",
+        "--subject",
+        "mathematics",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/sonex_year2_mathematics",
+        "--voice-id",
+        "s8txd4gyb5",
+        "--dry-run"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "sonex|year2|mathematics|real": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/build_pack_sonex.py",
+        "--level",
+        "year2",
+        "--subject",
+        "mathematics",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/sonex_year2_mathematics",
+        "--voice-id",
+        "s8txd4gyb5"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "sonex|year2|physical_education|dry": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/build_pack_sonex.py",
+        "--level",
+        "year2",
+        "--subject",
+        "physical_education",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/sonex_year2_physical_education",
+        "--voice-id",
+        "s8txd4gyb5",
+        "--dry-run"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "sonex|year2|physical_education|real": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/build_pack_sonex.py",
+        "--level",
+        "year2",
+        "--subject",
+        "physical_education",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/sonex_year2_physical_education",
+        "--voice-id",
+        "s8txd4gyb5"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "sonex|year2|science_technology|dry": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/build_pack_sonex.py",
+        "--level",
+        "year2",
+        "--subject",
+        "science_technology",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/sonex_year2_science_technology",
+        "--voice-id",
+        "s8txd4gyb5",
+        "--dry-run"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ],
+  "sonex|year2|science_technology|real": [
+    {
+      "command": [
+        "<python>",
+        "-X",
+        "utf8",
+        "-u",
+        "<ROOT>/engine/build_pack_sonex.py",
+        "--level",
+        "year2",
+        "--subject",
+        "science_technology",
+        "--content-dir",
+        "<ROOT>/_test_curriculum",
+        "--output-dir",
+        "<ROOT>/engine/test_output/sonex_year2_science_technology",
+        "--voice-id",
+        "s8txd4gyb5"
+      ],
+      "cwd": "<ROOT>"
+    }
+  ]
+}
